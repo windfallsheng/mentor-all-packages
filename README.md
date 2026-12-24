@@ -6,7 +6,7 @@
 
 ```bash
 # 主源：GitHub 公开包仓库（raw 匿名下载，curl 即可）
-curl -L --connect-timeout 8 --max-time 90 https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.29.tar.gz -o mentor-deploy.tar.gz
+curl -L --connect-timeout 8 --max-time 90 https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.30.tar.gz -o mentor-deploy.tar.gz
 
 # 备源：华为云公开端点（恒指向最新包）
 curl -L --connect-timeout 8 --max-time 120 http://101.245.106.84:8501/dl/mentor-deploy.tar.gz -o mentor-deploy.tar.gz
@@ -19,7 +19,8 @@ mkdir -p mentor-deploy && tar xzf mentor-deploy.tar.gz -C mentor-deploy && cd me
 
 | 文件 | 版本 | 大小 | md5 |
 |:---|:---|:---|:---|
-| mentor-deploy-1.73.29.tar.gz | deploy@1.73.28 | 8.2MB | 2a7c5beefa08099f338278e997bda480 |
+| mentor-deploy-1.73.30.tar.gz | deploy@1.73.30 | 8.2MB | 8b5edc29b2764b64ef0e7dd5ebc02c3e |
+| mentor-deploy-1.73.29.tar.gz | deploy@1.73.29 | 8.2MB | 7de250577ff1035dc0c4e29089065db6 |
 
 - 包内结构见包内 `README.md`（`serve.py` / `core/` / `web/` / `presets/` / `config.yaml` / `requirements.txt`）
 - 部署方式：`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt` → `systemd` 常驻（主密码走 `.env` 环境变量，见谋定 skill 的「云部署」说明）
