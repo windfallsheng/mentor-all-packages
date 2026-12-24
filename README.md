@@ -6,13 +6,13 @@
 
 ```bash
 # 主源：GitHub 公开包仓库（raw 匿名下载，curl 即可）
-curl -L https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.28.tar.gz -o mentor-deploy.tar.gz
+curl -L --connect-timeout 8 --max-time 90 https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.28.tar.gz -o mentor-deploy.tar.gz
 
 # 备源：华为云公开端点（恒指向最新包）
-curl -L http://101.245.106.84:8501/dl/mentor-deploy.tar.gz -o mentor-deploy.tar.gz
+curl -L --connect-timeout 8 --max-time 120 http://101.245.106.84:8501/dl/mentor-deploy.tar.gz -o mentor-deploy.tar.gz
 
 # 解包即用（认证外壳 serve.py + core 计算链 + 页面 + vendor + presets + geoip 库）
-tar xzf mentor-deploy.tar.gz && cd mentor-deploy && python3 serve.py
+mkdir -p mentor-deploy && tar xzf mentor-deploy.tar.gz -C mentor-deploy && cd mentor-deploy && python3 serve.py
 ```
 
 ## 包清单
