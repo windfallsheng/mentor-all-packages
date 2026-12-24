@@ -1,0 +1,32 @@
+# mentor-all-packages · 谋定部署包公共仓库
+
+谋定（mentor）个人投资罗盘 **部署版**安装包的公开分发仓库。任何人可匿名下载，**无需 git、无需账号、无需 token**。
+
+## 快速拉取（部署谋定）
+
+```bash
+# 主源：GitHub 公开包仓库（raw 匿名下载，curl 即可）
+curl -L https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.28.tar.gz -o mentor-deploy.tar.gz
+
+# 备源：华为云公开端点（恒指向最新包）
+curl -L http://101.245.106.84:8501/dl/mentor-deploy.tar.gz -o mentor-deploy.tar.gz
+
+# 解包即用（认证外壳 serve.py + core 计算链 + 页面 + vendor + presets + geoip 库）
+tar xzf mentor-deploy.tar.gz && cd mentor-deploy && python3 serve.py
+```
+
+## 包清单
+
+| 文件 | 版本 | 大小 | md5 |
+|:---|:---|:---|:---|
+| mentor-deploy-1.73.28.tar.gz | deploy@1.73.28 | 8.2MB | 2a7c5beefa08099f338278e997bda480 |
+
+- 包内结构见包内 `README.md`（`serve.py` / `core/` / `web/` / `presets/` / `config.yaml` / `requirements.txt`）
+- 部署方式：`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt` → `systemd` 常驻（主密码走 `.env` 环境变量，见谋定 skill 的「云部署」说明）
+- 部署包只含代码与示例配置，**不含任何运行时数据、个人持仓或密钥**（隐私硬门禁打包纪律）
+
+## 版本与更新
+
+- 新版本包以 `mentor-deploy-X.Y.Z.tar.gz` 命名追加到本仓库根目录（旧版保留，历史部署可回滚）
+- 华为云公开端点 `/dl/mentor-deploy.tar.gz` 恒指向最新包（自动被新包覆盖）
+- 版本递增规则见谋定 skill 包 `CHANGELOG.md` 的「部署版维护者规则」
