@@ -6,7 +6,7 @@
 
 ```bash
 # 主源：GitHub 公开包仓库（raw 匿名下载，curl 即可）
-curl -L --connect-timeout 8 --max-time 90 https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.30.tar.gz -o mentor-deploy.tar.gz
+curl -L --connect-timeout 8 --max-time 90 https://raw.githubusercontent.com/windfallsheng/mentor-all-packages/main/mentor-deploy-1.73.31.tar.gz -o mentor-deploy.tar.gz
 
 # 备源：华为云公开端点（恒指向最新包）
 curl -L --connect-timeout 8 --max-time 120 http://101.245.106.84:8501/dl/mentor-deploy.tar.gz -o mentor-deploy.tar.gz
@@ -19,6 +19,7 @@ mkdir -p mentor-deploy && tar xzf mentor-deploy.tar.gz -C mentor-deploy && cd me
 
 | 文件 | 版本 | 大小 | md5 |
 |:---|:---|:---|:---|
+| mentor-deploy-1.73.31.tar.gz | deploy@1.73.31 | 8.2MB | 64536bed9fb4ba0a7463182d6a4989fa |
 | mentor-deploy-1.73.30.tar.gz | deploy@1.73.30 | 8.2MB | 8b5edc29b2764b64ef0e7dd5ebc02c3e |
 | mentor-deploy-1.73.29.tar.gz | deploy@1.73.29 | 8.2MB | 7de250577ff1035dc0c4e29089065db6 |
 
