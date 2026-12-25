@@ -22,6 +22,8 @@ mkdir -p mentor-deploy && tar xzf mentor-deploy.tar.gz -C mentor-deploy && cd me
 | mentor-deploy-1.73.49.tar.gz | deploy@1.73.49 | 4.1M | 75f5d37cd79c7b9edd5c02e8542d393a |
 | mentor-deploy-1.73.50.tar.gz | deploy@1.73.50 | 4.1M | 3b62c6f8ccb2af8cb1dc5e2c74e1bbda |
 | mentor-deploy-1.73.52.tar.gz | deploy@1.73.52 | 4.1M | cf7f7a1ff9e9415a7a8f4bc1d2e941bf |
+| mentor-deploy-1.73.53.tar.gz | deploy@1.73.53 | 4.1M | c28b7e553d934f00aeb68a9e8cc36fb8 |
+| mentor-deploy-1.73.54.tar.gz | deploy@1.73.54 | 4.1M | d1043c8682c9d40c3d4db18b3f7be98d |
 | mentor-deploy-1.73.48.tar.gz | deploy@1.73.48 | 4.1M | 1fe73a0326e5248a7fffb35c962070ef |
 | mentor-deploy-1.73.45.tar.gz | deploy@1.73.45 | 4.1M | 73569aa1fc5b75cbf83f5816ac59b093 |
 | mentor-deploy-1.73.46.tar.gz | deploy@1.73.46 | 4.1M | 944d4c924db6f55885f0e17c5e61afbf |
