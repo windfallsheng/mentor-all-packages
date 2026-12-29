@@ -19,6 +19,7 @@ mkdir -p mentor-deploy && tar xzf mentor-deploy.tar.gz -C mentor-deploy && cd me
 
 | 文件 | 版本 | 大小 | md5 |
 |:---|:---|:---|:---|
+| mentor-deploy-1.75.4.tar.gz | deploy@1.75.4 | 8.2M | 05ef9b0cf0238893c33e5786376f6f6d |
 | mentor-deploy-1.73.49.tar.gz | deploy@1.73.49 | 4.1M | 75f5d37cd79c7b9edd5c02e8542d393a |
 | mentor-deploy-1.73.50.tar.gz | deploy@1.73.50 | 4.1M | 3b62c6f8ccb2af8cb1dc5e2c74e1bbda |
 | mentor-deploy-1.73.52.tar.gz | deploy@1.73.52 | 4.1M | cf7f7a1ff9e9415a7a8f4bc1d2e941bf |
